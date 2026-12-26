@@ -7,6 +7,16 @@ Release type: `site`
 
 ---
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: Error notes are kept in Markdown and published to GitHub Pages on each push to main. The notes were last updated on 2026-11-03. Full-text search has not been started.
+- Next: Decide how far to repair incomplete entries once the measurements are in (#129).
+
+- 更新日: 2026-12-26
+- 段階: エラーの記録を Markdown で集め、main に入ると GitHub Pages に公開する仕組みがある。記録の最後の更新は 2026-11-03。全文検索は未着手。
+- 次にやること: 記録の抜けや断片を直す範囲を、測定の結果を見て決める(#129)。
+
 ## 概要
 
 ### 目的
