@@ -17,6 +17,11 @@ Release type: `site`
 - 段階: エラーの記録を Markdown で集め、main に入ると GitHub Pages に公開する仕組みがある。記録の最後の更新は 2026-11-03。全文検索は未着手。
 - 次にやること: 記録の抜けや断片を直す範囲を、測定の結果を見て決める(#129)。
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## 概要
 
 ### 目的
